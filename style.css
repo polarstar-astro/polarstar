@@ -1,5 +1,5 @@
 /* ========================================
-   天文サークル ポーラスター｜サイト共通CSS
+   天文と写真のサークル ポーラスター｜サイト共通CSS
    ======================================== */
 
 /* 1. カラー・基本設定 */
@@ -152,7 +152,8 @@ a {
 }
 
 /* 共通ヒーローセクション */
-.common-hero {
+.common-hero,
+.hero {
     position: relative;
     width: min(1100px, calc(100% - 44px));
     height: 500px;
@@ -168,19 +169,14 @@ a {
 
 /* スマートフォン */
 @media (max-width: 760px) {
-    .common-hero {
+    .common-hero,
+    .hero {
         height: 280px;
     }
 }
 
 /* 4. トップ・スライドショー */
 .hero {
-    position: relative;
-    width: min(1100px, calc(100% - 44px));
-    height: 500px;
-    margin: 0 auto;
-    overflow: hidden;
-    background: #1a1a1a;
     color: var(--ink);
 }
 
@@ -226,10 +222,6 @@ a {
 
 /* スマートフォン：トップ・スライドショー */
 @media (max-width: 760px) {
-    .hero {
-        height: 280px;
-    }
-
     .hero-inner {
         padding: 75px 0 85px;
     }
@@ -317,7 +309,7 @@ a {
 .common-horizontal .common-item {
     width: 100%;
     margin: 0;
-	background-color: #292929;
+    background-color: #292929;
 }
 
 /* 横並び項目のタイトルを中央寄せ */
@@ -328,8 +320,8 @@ a {
 /* 入会案内の説明文（ボタンとは別の要素） */
 .join-description-top {
     text-align: center;
-	font-size: 20px;
-	font-weight: 600;
+    font-size: 20px;
+    font-weight: 600;
 }
 
 /* スマートフォン：サークル紹介・活動紹介 */
@@ -354,13 +346,13 @@ a {
     .common-caption {
         font-size: 18px;
     }
-	.common-horizontal,
+    .common-horizontal,
     .common-horizontal.two-columns {
         grid-template-columns: 1fr;
     }
-	.join-description-top {
+    .join-description-top {
     text-align: center;
-	font-size: 16px;
+    font-size: 16px;
 }
 }
 

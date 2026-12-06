@@ -399,3 +399,177 @@ a {
     background-color: #05b34c;
     opacity: 1;
 }
+
+/* 9. 活動予定 */
+.event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 95%;
+    margin: 24px auto 32px;
+}
+
+.event-item {
+    --event-padding: 24px;
+    padding: var(--event-padding);
+    background: #292929;
+    border: 1px solid var(--line);
+}
+
+.event-item h3 {
+    width: calc(85% + var(--event-padding) * 1.5);
+    margin: 0 0 12px calc(-1 * var(--event-padding));
+    padding: 0 0 4px var(--event-padding);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+    border-bottom: 1px solid #666666;
+}
+
+.event-item p {
+    margin: 4px 0;
+    color: #cccccc;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.9;
+}
+
+.event-item p.event-description {
+    margin: 12px 0 24px;
+    white-space: pre-wrap;
+}
+
+.event-item h4 {
+    margin: 24px 0 8px;
+    color: var(--ink);
+    font-weight: 700;
+}
+
+.event-item h4,
+.event-item p.event-description,
+.event-information span,
+.event-date {
+    font-size: 20px;
+}
+
+.event-date {
+    margin-left: 16px;
+}
+
+/* 活動タグ */
+.event-tags {
+    display: inline-flex;
+    flex-wrap: wrap;
+    vertical-align: middle;
+    gap: 6px;
+    margin-left: 20px;
+}
+
+.event-tag {
+    display: inline-block;
+    padding: 3px 10px;
+    background: #383838;
+    border: 1px solid #666666;
+    border-radius: 4px;
+    color: #eeeeee;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.event-tag[data-tag="体験参加可"] {
+    background: #244434;
+    border-color: #46785c;
+    color: #b5e6c8;
+}
+
+.event-tag[data-tag="宿泊"] {
+    background: #303c50;
+    border-color: #526985;
+    color: #c6d8f0;
+}
+
+/* スケジュール */
+.event-schedule {
+    padding-left: 16px;
+    border-left: 2px solid #666666;
+}
+
+/* 画像・横並び */
+.event-body {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.event-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.event-image {
+    display: block;
+    width: 45%;
+    height: 240px;
+    object-fit: contain;
+}
+
+/* 詳細ボタン */
+.event-detail-button {
+    width: 100%;
+    margin: 20px auto 0;
+    padding: 10px 16px;
+    border: 1px solid #666666;
+    color: var(--ink);
+    font-size: 16px;
+}
+
+.event-detail-button:hover {
+    background: #383838;
+}
+
+/* スマートフォン */
+@media (max-width: 760px) {
+    .event-item {
+        --event-padding: 18px;
+    }
+
+    .event-item h3 {
+        font-size: 26px;
+    }
+
+    .event-item p {
+        font-size: 14px;
+    }
+
+    .event-item h4,
+    .event-item p.event-description,
+    .event-information span,
+    .event-date {
+        font-size: 18px;
+    }
+
+    .event-date {
+        display: block;
+        margin: 4px 0;
+    }
+
+    .event-tags {
+        display: flex;
+        margin: 8px 0;
+    }
+
+    .event-tag {
+        font-size: 12px;
+    }
+
+    .event-body {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .event-image {
+        width: 100%;
+    }
+}

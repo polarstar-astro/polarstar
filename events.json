@@ -1,0 +1,17 @@
+[
+    {
+        "id": "20270116",
+        "title": "天体観望会",
+        "description": "月や土星を望遠鏡で見ます！スマホでも頑張れば撮れるのでぜひチャレンジしてください！",
+        "date": "2027-01-16",
+        "tags": ["日帰り", "体験参加可"],
+        "time": "17:30",
+        "place": "白川公園",
+        "schedule": [
+            "17:30 集合",
+            "自由解散",
+            "希望者で夜ご飯に"
+        ],
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Waning_Gibbous_Moon_–_High-Resolution_Lunar_Imaging.jpg?width=1280"
+    }
+]

@@ -65,6 +65,7 @@ fetch("events.json")
                                 <div class="event-information">
                                     <p>集合時間：<span>${event.time}</span></p>
                                     <p>活動場所：<span>${event.place}</span></p>
+									<p>参加費：<span>${event.fee}</span></p>
 
                                     ${detailed && event.meeting && event.meeting.trim() !== event.place.trim() ? `
                                         <p>集合場所：<span>${event.meeting}</span></p>
